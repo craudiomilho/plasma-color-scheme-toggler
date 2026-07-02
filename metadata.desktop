@@ -1,0 +1,14 @@
+[Desktop Entry]
+Name=Color Scheme Toggler
+Name[pt_BR]=Alternador de Esquema de Cores
+Comment=One-click toggle between two color schemes
+Comment[pt_BR]=Alterne entre dois esquemas de cores com um clique
+Icon=preferences-desktop-color
+Type=Service
+X-KDE-ServiceTypes=Plasma/Applet
+X-Plasma-API=declarativeappletscript
+X-Plasma-MainScript=ui/main.qml
+X-KDE-PluginInfo-Name=com.github.opencode.colorschemetoggler-v4
+X-KDE-PluginInfo-Category=System Information
+X-KDE-PluginInfo-Author=Cláudio Brandão
+X-KDE-PluginInfo-Version=4.0

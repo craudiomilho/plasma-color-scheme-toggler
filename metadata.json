@@ -1,0 +1,25 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "craudio@disroot.org",
+                "Name": "Cláudio Brandão"
+            }
+        ],
+        "Category": "System Information",
+        "Dependencies": [],
+        "Description": "One-click toggle between two color schemes",
+        "Description[pt_BR]": "Alterne entre dois esquemas de cores com um clique",
+        "EnabledByDefault": true,
+        "Icon": "preferences-desktop-color",
+        "Id": "com.github.opencode.colorschemetoggler-v4",
+        "License": "GPL-3",
+        "Name": "Color Scheme Toggler",
+        "Name[pt_BR]": "Alternador de Esquema de Cores",
+        "ServiceTypes": ["Plasma/Applet"],
+        "Version": "4.0",
+        "Website": ""
+    },
+    "X-Plasma-API": "declarativeappletscript",
+    "X-Plasma-MainScript": "ui/main.qml"
+}
