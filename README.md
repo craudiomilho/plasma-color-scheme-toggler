@@ -1,6 +1,7 @@
 # Plasma Color Scheme Toggler
 
 KDE Plasma 6 panel widget to toggle between two color schemes manually or automatically by time of day.
+<img width="724" height="567" alt="image" src="https://github.com/user-attachments/assets/91991d1d-2cb9-4bf5-a381-ecb8d7051ad2" />
 
 ## Features
 
